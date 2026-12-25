@@ -1,86 +1,55 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Beyond Ordinary — Piyu × Dakshu</title>
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160b12"><title>Beyond Ordinary — Piyu × Dakshu</title>
 <style>
-:root{--bg:#100b0e;--panel:#1b1117;--pink:#e8a9b9;--soft:#f4dce2;--muted:#b99ca5;--wine:#6d263d}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at 50% 0%,#3a1826 0%,var(--bg) 55%);color:var(--soft);font-family:Georgia,'Times New Roman',serif;min-height:100vh;overflow-x:hidden}
-main{width:min(900px,92%);margin:auto}
-.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:70px 20px;position:relative}
-.eyebrow{letter-spacing:.35em;color:var(--pink);font:11px Arial,sans-serif}
-h1{font-size:clamp(48px,10vw,94px);font-weight:400;letter-spacing:.06em;margin:22px 0 8px}
-.names{font-size:clamp(19px,4vw,27px);color:var(--pink);letter-spacing:.16em}
-.sub{font:13px Arial,sans-serif;letter-spacing:.12em;color:var(--muted);margin:28px 0}
-button,.button{border:1px solid #a95b75;background:linear-gradient(135deg,#68243b,#3a1726);color:#fff0f3;padding:14px 25px;border-radius:3px;text-decoration:none;letter-spacing:.1em;font:12px Arial,sans-serif;cursor:pointer;display:inline-block}
-button:hover,.button:hover{background:#82334f}
-section{padding:80px 0;border-top:1px solid #55303d;text-align:center}
-h2{font-weight:400;font-size:clamp(28px,5vw,42px);color:var(--pink);margin:0 0 25px}
-.letter{max-width:650px;margin:auto;font-size:19px;line-height:1.9;color:#ead5dc}
-.small{font:12px Arial,sans-serif;color:var(--muted);letter-spacing:.08em}
-.stars{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:35px 0}
-.star{width:90px;height:90px;border:1px solid #704052;border-radius:50%;display:grid;place-items:center;font-size:30px;color:var(--pink);background:#24131c;cursor:pointer}
-.reveal{max-width:500px;min-height:50px;margin:20px auto;color:var(--pink);font-size:18px;line-height:1.6}
-.cta{margin-top:24px}
-footer{text-align:center;padding:45px 10px 60px;color:#987b85;font:11px Arial,sans-serif;letter-spacing:.12em}
-.petal{position:fixed;top:-20px;color:#c77b91;opacity:.5;pointer-events:none;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-@media(max-width:600px){section{padding:60px 0}.letter{font-size:17px}.star{width:76px;height:76px}}
-</style>
-</head>
-<body>
-<main>
-<header class="hero">
-  <div>
-    <div class="eyebrow">A LITTLE WORLD, MADE FOR YOU</div>
-    <h1>BEYOND<br>ORDINARY</h1>
-    <div class="names">PIYU <span style="color:#98717e">×</span> DAKSHU</div>
-    <p class="sub">Some people make life feel a little more beautiful.</p>
-    <a class="button" href="#letter">OPEN THE LETTER</a>
-  </div>
-</header>
-<section id="letter">
-  <div class="eyebrow">A NOTE FOR YOU</div>
-  <h2>Dear Piyu,</h2>
-  <div class="letter">
-    I don't know how to put everything I feel into a few words, but I want you to know how much you mean to me. Thank you for your care, your patience, your little efforts, and for being part of my days.<br><br>
-    I hope we keep making memories, learning together, supporting each other, and choosing each other through all the ordinary and extraordinary days.<br><br>
-    This little page is just for you. Every click has a tiny surprise, and the last part is something I want to hear from you. ❤️<br><br>
-    <span style="color:var(--pink)">— Yours, Dakshu</span>
-  </div>
-</section>
-<section>
-  <div class="eyebrow">A FEW LITTLE SECRETS</div>
-  <h2>Find the hidden stars</h2>
-  <p class="small">Tap each star. There is a little message waiting.</p>
-  <div class="stars">
-    <button class="star" onclick="show(0)">✦</button>
-    <button class="star" onclick="show(1)">✧</button>
-    <button class="star" onclick="show(2)">✦</button>
-  </div>
-  <div class="reveal" id="reveal">Your surprises are waiting here…</div>
-</section>
-<section>
-  <div class="eyebrow">ONE LAST THING</div>
-  <h2>Your turn, Piyu.</h2>
-  <p class="letter">I made a few questions for you. Answer them whenever you feel like it. Your answers will be shared with Dakshu, so he can read them later. ❤️</p>
-  <p class="small">No rush. Just answer honestly.</p>
-  <div class="cta">
-    <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdjCrtn9pjCyaYjblpY9_QUTs5gdzs2ixl43mgBUDNUO1pIMQ/viewform?usp=publish-editor" target="_blank" rel="noopener">ANSWER MY QUESTIONS ♡</a>
-  </div>
-</section>
-<footer>MADE WITH CARE · PIYU × DAKSHU</footer>
-</main>
+:root{--bg:#160b12;--rose:#d98da4;--pink:#f4cbd7;--cream:#fff0f3;--muted:#c5a5af}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#59243a 0%,#160b12 55%);color:var(--cream);font-family:Georgia,serif;overflow-x:hidden}
+nav{position:fixed;z-index:5;top:0;width:100%;display:flex;justify-content:center;gap:clamp(12px,4vw,38px);padding:17px 8px;background:#160b12d9;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff15}
+nav a{font:10px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;text-decoration:none;color:#e8c4ce}
+.wrap{width:min(950px,90%);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:100px 15px 70px;position:relative}
+.kicker{font:10px Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--rose)}
+h1{font-size:clamp(52px,11vw,112px);font-weight:400;line-height:.92;letter-spacing:.05em;margin:28px 0 20px}
+.names{font-size:clamp(20px,4vw,28px);letter-spacing:.2em;color:var(--pink)}
+.hero p{font:12px/2 Arial,sans-serif;letter-spacing:.1em;color:var(--muted);max-width:440px;margin:25px auto 32px}
+.btn{display:inline-block;text-decoration:none;border:1px solid #b66b83;padding:15px 24px;color:#fff4f6;background:linear-gradient(120deg,#6a263f,#3a1427);font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;transition:.25s}
+.btn:hover{transform:translateY(-3px);background:#79334d}.scroll{position:absolute;bottom:25px;font:9px Arial,sans-serif;letter-spacing:.3em;color:#a98491}
+section{padding:100px 0;border-top:1px solid #ffffff14}.head{text-align:center;margin-bottom:42px}
+h2{font-size:clamp(32px,6vw,54px);font-weight:400;color:var(--pink);margin:14px 0}
+.lead{font:11px/1.8 Arial,sans-serif;color:var(--muted);letter-spacing:.1em}
+.letter{max-width:720px;margin:auto;padding:clamp(26px,6vw,55px);border:1px solid #9a536c66;background:linear-gradient(145deg,#2c1420,#1c1018);box-shadow:0 25px 80px #0004}
+.letter p{font-size:clamp(16px,2.4vw,19px);line-height:2;color:#f0dce2;margin:0 0 18px}.sign{color:var(--rose)!important;font-style:italic}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{min-height:190px;padding:27px 22px;background:#28131e;border:1px solid #673448;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.symbol{font-size:30px;color:var(--rose);margin-bottom:15px}.card h3{font-size:20px;font-weight:400;color:var(--pink);margin:0 0 10px}.card p{font:12px/1.8 Arial,sans-serif;color:var(--muted);margin:0}
+.center{text-align:center}.stars{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:30px 0}
+.star{width:75px;height:75px;border-radius:50%;border:1px solid #a45b75;background:#2c1420;color:#f5c5d3;font-size:28px;cursor:pointer}
+#secret{min-height:48px;color:var(--pink);font-size:18px;line-height:1.7}
+.finalbox{max-width:700px;margin:auto;padding:45px 25px;border:1px solid #8e4a6266;background:#21111ad9;text-align:center}.finalbox p{font:14px/2 Arial,sans-serif;color:#d9bdc6;max-width:520px;margin:20px auto 28px}
+footer{text-align:center;padding:35px 10px 55px;color:#967580;font:9px Arial,sans-serif;letter-spacing:.24em}
+.petal{position:fixed;top:-30px;z-index:-1;color:#d98da4;opacity:.38;pointer-events:none;animation:fall linear infinite}@keyframes fall{to{transform:translate3d(35px,110vh,0) rotate(420deg)}}
+@media(max-width:650px){nav{gap:12px}nav a{font-size:8px;letter-spacing:.08em}.cards{grid-template-columns:1fr}.card{min-height:140px}section{padding:72px 0}}
+</style></head><body>
+<nav><a href="#home">Home</a><a href="#letter">Letter</a><a href="#moments">Little things</a><a href="#surprise">Surprises</a><a href="#questions">Your turn</a></nav>
+<header class="hero" id="home"><div><div class="kicker">A small corner of the internet, just for you</div><h1>BEYOND<br>ORDINARY</h1><div class="names">PIYU <span style="color:#9b687a">×</span> DAKSHU</div><p>Not a perfect story. Just two people, little moments, silly smiles and memories still waiting to happen.</p><a class="btn" href="#letter">Open your letter ♡</a></div><div class="scroll">SCROLL A LITTLE ↓</div></header>
+<main class="wrap">
+<section id="letter"><div class="head"><div class="kicker">A note from me to you</div><h2>Dear Piyuuu,</h2><div class="lead">Just for you, meri wify. ❤️</div></div><div class="letter">
+<p>Piyuuu meri jaan, meri cutie, meri wify! ❤️</p>
+<p>Humein nahi pata ki hum kab mile the, but aaj humein mile hue 1 saal ho gaya hai.</p>
+<p>Is 1 saal mein bahot kuch ho gaya. Honestly, ye longest time hoga jab maine kisi se itni baat ki ho.</p>
+<p>Mai explain nahi kar sakta ki mai tujhse kitna pyaar karta hu. Kabhi kabhi mann karta hai tu mere paas hoti toh tujhe hug karta, kiss karta aur apne paas rakhta.</p>
+<p>Mai tere se itna obsessed hu ki ab tere bina nahi reh sakta.</p>
+<p>Is 1 saal mein humne ache aur bure dono din dekhe hain. Ladai bhi hui, but phir bhi hum saath hain aur hamesha saath rahenge.</p>
+<p>Thank you for everything, hamesha meri care karne aur mera saath dene ke liye.</p>
+<p class="sign">I love you so much, Piyuuu! ❤️🥹<br>Dakshu</p></div></section>
+<section id="moments"><div class="head"><div class="kicker">The things that matter</div><h2>Little things, big meaning.</h2><div class="lead">The sweetest memories are often the simplest ones.</div></div><div class="cards">
+<article class="card"><div class="symbol">♡</div><h3>Your presence</h3><p>Even a normal day feels different when we get to talk.</p></article>
+<article class="card"><div class="symbol">✧</div><h3>Our laughter</h3><p>The random jokes and silly conversations I never want to forget.</p></article>
+<article class="card"><div class="symbol">❀</div><h3>Our tomorrow</h3><p>More memories, more learning, and more reasons to smile.</p></article></div></section>
+<section id="surprise"><div class="head"><div class="kicker">A tiny interactive surprise</div><h2>Choose a little star.</h2><div class="lead">Tap all three. Each one has a message for you.</div></div><div class="center"><div class="stars"><button class="star" onclick="reveal(0)">✦</button><button class="star" onclick="reveal(1)">✧</button><button class="star" onclick="reveal(2)">✦</button></div><div id="secret" aria-live="polite">A little surprise is waiting…</div></div></section>
+<section id="questions"><div class="finalbox"><div class="kicker">Now it's your turn</div><h2>One little thing from you?</h2><p>I made a few questions for you. Answer whenever you feel comfortable. Your answers will be shared with Dakshu so he can read them later. No pressure — just your honest thoughts. ♡</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdjCrtn9pjCyaYjblpY9_QUTs5gdzs2ixl43mgBUDNUO1pIMQ/viewform?usp=publish-editor" target="_blank" rel="noopener">Answer the questions ↗</a></div></section>
+</main><footer>MADE WITH CARE · PIYU × DAKSHU · 2026</footer>
 <script>
-const messages=[
- "You make even the simplest moments feel special. ♡",
- "My favourite place is wherever we can laugh together.",
- "Whatever the future looks like, I hope we keep cheering each other on. ✨"
-];
-function show(i){document.getElementById('reveal').textContent=messages[i]}
-for(let i=0;i<16;i++){let p=document.createElement('span');p.className='petal';p.textContent='✿';p.style.left=Math.random()*100+'vw';p.style.animationDuration=(9+Math.random()*12)+'s';p.style.animationDelay=(-Math.random()*18)+'s';p.style.fontSize=(10+Math.random()*13)+'px';document.body.appendChild(p)}
-</script>
-</body>
-</html>
+const notes=["Your little efforts mean more than you probably realise. ♡","Some of my favourite moments are the ones where we laugh over absolutely nothing.","Here's to more good days, honest talks and memories we haven't made yet. ✨"];
+function reveal(i){document.getElementById('secret').textContent=notes[i]}
+for(let i=0;i<20;i++){const p=document.createElement('span');p.className='petal';p.textContent=['✿','❀','·'][i%3];p.style.left=Math.random()*100+'vw';p.style.animationDuration=(10+Math.random()*14)+'s';p.style.animationDelay=(-Math.random()*20)+'s';p.style.fontSize=(12+Math.random()*15)+'px';document.body.appendChild(p)}
+</script></body></html>
