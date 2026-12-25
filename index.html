@@ -1,43 +1,47 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#160b12"><title>Beyond Ordinary — Piyu × Dakshu</title>
+<meta name="theme-color" content="#180b17"><title>Beyond Ordinary — Piyu × Dakshu</title>
 <style>
-:root{--bg:#160b12;--rose:#d98da4;--pink:#f4cbd7;--cream:#fff0f3;--muted:#c5a5af}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#59243a 0%,#160b12 55%);color:var(--cream);font-family:Georgia,serif;overflow-x:hidden}
-nav{position:fixed;z-index:5;top:0;width:100%;display:flex;justify-content:center;gap:clamp(12px,4vw,38px);padding:17px 8px;background:#160b12d9;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff15}
-nav a{font:10px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;text-decoration:none;color:#e8c4ce}
-.wrap{width:min(950px,90%);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:100px 15px 70px;position:relative}
-.kicker{font:10px Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--rose)}
-h1{font-size:clamp(52px,11vw,112px);font-weight:400;line-height:.92;letter-spacing:.05em;margin:28px 0 20px}
-.names{font-size:clamp(20px,4vw,28px);letter-spacing:.2em;color:var(--pink)}
-.hero p{font:12px/2 Arial,sans-serif;letter-spacing:.1em;color:var(--muted);max-width:440px;margin:25px auto 32px}
-.btn{display:inline-block;text-decoration:none;border:1px solid #b66b83;padding:15px 24px;color:#fff4f6;background:linear-gradient(120deg,#6a263f,#3a1427);font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;transition:.25s}
-.btn:hover{transform:translateY(-3px);background:#79334d}.scroll{position:absolute;bottom:25px;font:9px Arial,sans-serif;letter-spacing:.3em;color:#a98491}
-section{padding:100px 0;border-top:1px solid #ffffff14}.head{text-align:center;margin-bottom:42px}
-h2{font-size:clamp(32px,6vw,54px);font-weight:400;color:var(--pink);margin:14px 0}
-.lead{font:11px/1.8 Arial,sans-serif;color:var(--muted);letter-spacing:.1em}
-.letter{max-width:720px;margin:auto;padding:clamp(26px,6vw,55px);border:1px solid #9a536c66;background:linear-gradient(145deg,#2c1420,#1c1018);box-shadow:0 25px 80px #0004}
-.letter p{font-size:clamp(16px,2.4vw,19px);line-height:2;color:#f0dce2;margin:0 0 18px}.sign{color:var(--rose)!important;font-style:italic}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{min-height:190px;padding:27px 22px;background:#28131e;border:1px solid #673448;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center}
-.symbol{font-size:30px;color:var(--rose);margin-bottom:15px}.card h3{font-size:20px;font-weight:400;color:var(--pink);margin:0 0 10px}.card p{font:12px/1.8 Arial,sans-serif;color:var(--muted);margin:0}
-.center{text-align:center}.stars{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:30px 0}
-.star{width:75px;height:75px;border-radius:50%;border:1px solid #a45b75;background:#2c1420;color:#f5c5d3;font-size:28px;cursor:pointer}
-#secret{min-height:48px;color:var(--pink);font-size:18px;line-height:1.7}
-.finalbox{max-width:700px;margin:auto;padding:45px 25px;border:1px solid #8e4a6266;background:#21111ad9;text-align:center}.finalbox p{font:14px/2 Arial,sans-serif;color:#d9bdc6;max-width:520px;margin:20px auto 28px}
-footer{text-align:center;padding:35px 10px 55px;color:#967580;font:9px Arial,sans-serif;letter-spacing:.24em}
-.petal{position:fixed;top:-30px;z-index:-1;color:#d98da4;opacity:.38;pointer-events:none;animation:fall linear infinite}@keyframes fall{to{transform:translate3d(35px,110vh,0) rotate(420deg)}}
-@media(max-width:650px){nav{gap:12px}nav a{font-size:8px;letter-spacing:.08em}.cards{grid-template-columns:1fr}.card{min-height:140px}section{padding:72px 0}}
+:root{--bg:#180b17;--rose:#e98cae;--pink:#ffd0df;--cream:#fff0f5;--muted:#d0aab9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 30%,#48152f 0%,#210d20 48%,#100912 100%);color:var(--cream);font-family:Georgia,serif;overflow-x:hidden}
+nav{position:fixed;z-index:10;top:0;width:100%;display:flex;justify-content:center;gap:clamp(10px,4vw,36px);padding:16px 8px;background:#160b12c9;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff15}
+nav a{font:10px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;text-decoration:none;color:#f0c4d2}
+.wrap{width:min(950px,90%);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:95px 15px 55px;position:relative}
+.kicker{font:10px Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--rose)}
+h1{font-size:clamp(48px,10vw,100px);font-weight:400;line-height:.95;letter-spacing:.05em;margin:20px 0}
+.names{font-size:clamp(19px,4vw,27px);letter-spacing:.2em;color:var(--pink)}
+.hero p{font:12px/2 Arial,sans-serif;letter-spacing:.1em;color:var(--muted);max-width:440px;margin:20px auto}
+.btn{display:inline-block;text-decoration:none;border:1px solid #c06d8c;padding:14px 23px;color:#fff4f7;background:linear-gradient(120deg,#702342,#3b142c);font:10px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase}
+section{padding:90px 0;border-top:1px solid #ffffff14}.head{text-align:center;margin-bottom:38px}
+h2{font-size:clamp(30px,6vw,50px);font-weight:400;color:var(--pink);margin:13px 0}.lead{font:11px/1.8 Arial,sans-serif;color:var(--muted);letter-spacing:.1em}
+.letter{max-width:720px;margin:auto;padding:clamp(25px,6vw,52px);border:1px solid #a34d7066;background:linear-gradient(145deg,#321326,#1c101c);box-shadow:0 25px 80px #0005}
+.letter p{font-size:clamp(16px,2.4vw,19px);line-height:2;color:#f4dce5;margin:0 0 17px}.sign{color:var(--rose)!important;font-style:italic}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{min-height:175px;padding:25px 20px;background:#2b1425;border:1px solid #743752;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.symbol{font-size:29px;color:var(--rose);margin-bottom:13px}.card h3{font-size:20px;font-weight:400;color:var(--pink);margin:0 0 9px}.card p{font:12px/1.8 Arial,sans-serif;color:var(--muted);margin:0}
+.center{text-align:center}.stars{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:28px 0}.star{width:72px;height:72px;border-radius:50%;border:1px solid #b65b80;background:#35152c;color:#ffd2e1;font-size:28px;cursor:pointer}
+#secret{min-height:45px;color:var(--pink);font-size:18px;line-height:1.7}
+.finalbox{max-width:700px;margin:auto;padding:40px 23px;border:1px solid #a34d7066;background:#241323;text-align:center}.finalbox p{font:14px/2 Arial,sans-serif;color:#e3c2ce;max-width:520px;margin:18px auto 26px}
+footer{text-align:center;padding:35px 10px 50px;color:#a27c8c;font:9px Arial,sans-serif;letter-spacing:.23em}
+.petal{position:fixed;top:-25px;z-index:1;color:#f2a4c0;opacity:.5;pointer-events:none;animation:fall linear infinite}@keyframes fall{to{transform:translate3d(35px,110vh,0) rotate(420deg)}}
+/* Blooming code-rose animation */
+.bloom-wrap{width:min(440px,88vw);height:390px;margin:24px auto 10px;position:relative;display:grid;place-items:center;filter:drop-shadow(0 0 22px #ff5b9b55)}
+#roseCanvas{width:100%;height:100%;display:block}
+.bloom-caption{font:9px Arial,sans-serif;letter-spacing:.28em;color:#e8a4bb;text-transform:uppercase;margin-top:-3px}
+@media(max-width:650px){nav{gap:10px}nav a{font-size:8px;letter-spacing:.07em}.cards{grid-template-columns:1fr}.card{min-height:130px}section{padding:68px 0}.bloom-wrap{height:330px}}
+@media(prefers-reduced-motion:reduce){.petal{display:none}}
 </style></head><body>
-<nav><a href="#home">Home</a><a href="#letter">Letter</a><a href="#moments">Little things</a><a href="#surprise">Surprises</a><a href="#questions">Your turn</a></nav>
-<header class="hero" id="home"><div><div class="kicker">A small corner of the internet, just for you</div><h1>BEYOND<br>ORDINARY</h1><div class="names">PIYU <span style="color:#9b687a">×</span> DAKSHU</div><p>Not a perfect story. Just two people, little moments, silly smiles and memories still waiting to happen.</p><a class="btn" href="#letter">Open your letter ♡</a></div><div class="scroll">SCROLL A LITTLE ↓</div></header>
+<nav><a href="#home">Home</a><a href="#letter">Letter</a><a href="#moments">Little things</a><a href="#bloom">For you</a><a href="#questions">Your turn</a></nav>
+<header class="hero" id="home"><div><div class="kicker">A small corner of the internet, just for you</div><h1>BEYOND<br>ORDINARY</h1><div class="names">PIYU <span style="color:#a76b87">×</span> DAKSHU</div>
+<div class="bloom-wrap"><canvas id="roseCanvas" aria-label="An animated pink rose blooming from tiny glowing code-like particles"></canvas></div><div class="bloom-caption">A flower, made of little pieces of code</div>
+<p>Not a perfect story. Just two people, little moments, silly smiles and memories still waiting to happen.</p><a class="btn" href="#letter">Open your letter ♡</a></div></header>
 <main class="wrap">
 <section id="letter"><div class="head"><div class="kicker">A note from me to you</div><h2>Dear Piyuuu,</h2><div class="lead">Just for you, meri wify. ❤️</div></div><div class="letter">
 <p>Piyuuu meri jaan, meri cutie, meri wify! ❤️</p>
 <p>Humein nahi pata ki hum kab mile the, but aaj humein mile hue 1 saal ho gaya hai.</p>
 <p>Is 1 saal mein bahot kuch ho gaya. Honestly, ye longest time hoga jab maine kisi se itni baat ki ho.</p>
 <p>Mai explain nahi kar sakta ki mai tujhse kitna pyaar karta hu. Kabhi kabhi mann karta hai tu mere paas hoti toh tujhe hug karta, kiss karta aur apne paas rakhta.</p>
-<p>Mai tere se itna obsessed hu ki ab tere bina nahi reh sakta.</p>
+<p>Mai terese itna obsessed hu ki ab tere bina nahi reh sakta.</p>
 <p>Is 1 saal mein humne ache aur bure dono din dekhe hain. Ladai bhi hui, but phir bhi hum saath hain aur hamesha saath rahenge.</p>
 <p>Thank you for everything, hamesha meri care karne aur mera saath dene ke liye.</p>
 <p class="sign">I love you so much, Piyuuu! ❤️🥹<br>Dakshu</p></div></section>
@@ -45,11 +49,55 @@ footer{text-align:center;padding:35px 10px 55px;color:#967580;font:9px Arial,san
 <article class="card"><div class="symbol">♡</div><h3>Your presence</h3><p>Even a normal day feels different when we get to talk.</p></article>
 <article class="card"><div class="symbol">✧</div><h3>Our laughter</h3><p>The random jokes and silly conversations I never want to forget.</p></article>
 <article class="card"><div class="symbol">❀</div><h3>Our tomorrow</h3><p>More memories, more learning, and more reasons to smile.</p></article></div></section>
-<section id="surprise"><div class="head"><div class="kicker">A tiny interactive surprise</div><h2>Choose a little star.</h2><div class="lead">Tap all three. Each one has a message for you.</div></div><div class="center"><div class="stars"><button class="star" onclick="reveal(0)">✦</button><button class="star" onclick="reveal(1)">✧</button><button class="star" onclick="reveal(2)">✦</button></div><div id="secret" aria-live="polite">A little surprise is waiting…</div></div></section>
+<section id="bloom"><div class="head"><div class="kicker">Something I made for you</div><h2>Just like a little love, in bloom.</h2><div class="lead">A rose that slowly grows from tiny glowing fragments.</div></div><div class="bloom-wrap"><canvas id="roseCanvas2" aria-label="Animated rose blooming from particles"></canvas></div></section>
 <section id="questions"><div class="finalbox"><div class="kicker">Now it's your turn</div><h2>One little thing from you?</h2><p>I made a few questions for you. Answer whenever you feel comfortable. Your answers will be shared with Dakshu so he can read them later. No pressure — just your honest thoughts. ♡</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdjCrtn9pjCyaYjblpY9_QUTs5gdzs2ixl43mgBUDNUO1pIMQ/viewform?usp=publish-editor" target="_blank" rel="noopener">Answer the questions ↗</a></div></section>
 </main><footer>MADE WITH CARE · PIYU × DAKSHU · 2026</footer>
 <script>
 const notes=["Your little efforts mean more than you probably realise. ♡","Some of my favourite moments are the ones where we laugh over absolutely nothing.","Here's to more good days, honest talks and memories we haven't made yet. ✨"];
 function reveal(i){document.getElementById('secret').textContent=notes[i]}
-for(let i=0;i<20;i++){const p=document.createElement('span');p.className='petal';p.textContent=['✿','❀','·'][i%3];p.style.left=Math.random()*100+'vw';p.style.animationDuration=(10+Math.random()*14)+'s';p.style.animationDelay=(-Math.random()*20)+'s';p.style.fontSize=(12+Math.random()*15)+'px';document.body.appendChild(p)}
+for(let i=0;i<18;i++){const p=document.createElement('span');p.className='petal';p.textContent=['✿','❀','·'][i%3];p.style.left=Math.random()*100+'vw';p.style.animationDuration=(10+Math.random()*14)+'s';p.style.animationDelay=(-Math.random()*20)+'s';p.style.fontSize=(12+Math.random()*15)+'px';document.body.appendChild(p)}
+// Draw a rose from animated glowing code-like particles; canvas scales for mobile.
+function startRose(canvas){
+ if(!canvas)return;const ctx=canvas.getContext('2d');let w,h,dpr=1,t=0,raf;
+ function resize(){const r=canvas.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,2);w=r.width;h=r.height;canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+ resize();window.addEventListener('resize',resize);
+ const bits=[];const rand=(a,b)=>a+Math.random()*(b-a);
+ function add(x,y,col){bits.push({x,y,vx:rand(-.45,.45),vy:rand(-.7,.3),life:rand(35,100),max:100,size:rand(.7,2),col})}
+ function draw(){
+  t+=.012;ctx.clearRect(0,0,w,h);const cx=w/2, top=h*.43, scale=Math.min(w/360,h/340);
+  // Stem and leaves grow in with a soft glowing stroke.
+  const grow=Math.min(1,Math.max(0,(t-.3)/2));
+  ctx.save();ctx.translate(cx,top);ctx.scale(scale,scale);
+  ctx.lineCap='round';ctx.shadowBlur=14;ctx.shadowColor='#5cffad';
+  ctx.strokeStyle='#4bba86';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(0,12);ctx.quadraticCurveTo(-4,95,2,190*grow);ctx.stroke();
+  function leaf(side,y,delay){let g=Math.max(0,Math.min(1,(t-delay)/.8));if(!g)return;ctx.save();ctx.translate(0,y);ctx.scale(side*g,g);ctx.fillStyle='#267b60';ctx.strokeStyle='#78d9a8';ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(25,-28,62,-17);ctx.quadraticCurveTo(48,12,0,0);ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(53,-15);ctx.stroke();ctx.restore()}
+  leaf(-1,115,1.3);leaf(1,160,1.8);
+  // Rose petals: layered parametric petals unfold and sway.
+  const bloom=Math.max(0,Math.min(1,(t-.5)/3));const sway=Math.sin(t*1.4)*.025;
+  ctx.translate(0,-5);ctx.rotate(sway);
+  for(let layer=0;layer<4;layer++){
+   const count=[5,7,9,11][layer],rx=[12,24,36,45][layer],ry=[17,27,34,37][layer];
+   for(let i=0;i<count;i++){
+    const a=(i/count)*Math.PI*2+layer*.42;
+    const open=bloom*(.35+layer*.2);
+    ctx.save();ctx.rotate(a);ctx.translate(0,-(7+layer*5)*open);
+    ctx.scale(open,open);
+    const grad=ctx.createRadialGradient(0,-ry*.25,2,0,0,ry*1.2);
+    grad.addColorStop(0,layer<2?'#ffb4d0':'#ff719f');grad.addColorStop(.7,layer<2?'#ed6f9c':'#d83e7b');grad.addColorStop(1,'#79264f');
+    ctx.fillStyle=grad;ctx.strokeStyle='#ffb6d0';ctx.globalAlpha=.92;ctx.lineWidth=1.1;ctx.shadowBlur=12;ctx.shadowColor='#ff4f91';
+    ctx.beginPath();ctx.moveTo(0,0);ctx.bezierCurveTo(-rx,-ry*.45,-rx*.75,-ry*1.25,0,-ry);ctx.bezierCurveTo(rx*.85,-ry*1.25,rx,-ry*.4,0,0);ctx.fill();ctx.stroke();ctx.restore();
+   }
+  }
+  ctx.restore();
+  // Tiny code fragments orbit and settle around the flower.
+  const words=['love','♡','forever','you','0101','<3','piyu','dakshu','✦'];
+  if(Math.random()<.48){let a=rand(0,Math.PI*2),r=rand(35,125)*scale;add(cx+Math.cos(a)*r,top+Math.sin(a)*r,Math.random()>.5?'#ff9fc2':'#8de6bd')}
+  for(let i=bits.length-1;i>=0;i--){let b=bits[i];b.x+=b.vx;b.y+=b.vy;b.life--;ctx.globalAlpha=Math.max(0,b.life/b.max);ctx.fillStyle=b.col;ctx.font='8px monospace';ctx.fillText(words[i%words.length],b.x,b.y);if(b.life<=0)bits.splice(i,1)}
+  ctx.globalAlpha=1;
+  if(t>9){t=0;bits.length=0}
+  raf=requestAnimationFrame(draw)
+ }
+ draw();return()=>{cancelAnimationFrame(raf);window.removeEventListener('resize',resize)}
+}
+startRose(document.getElementById('roseCanvas'));startRose(document.getElementById('roseCanvas2'));
 </script></body></html>
