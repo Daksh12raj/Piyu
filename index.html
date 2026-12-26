@@ -1,124 +1,119 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Beyond Ordinary — Piyu × Dakshu</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100b20">
+<title>For Piyu ♡</title>
 <style>
-:root{--bg:#100b0e;--panel:#1b1117;--pink:#e8a9b9;--soft:#f4dce2;--muted:#b99ca5;--wine:#6d263d}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at 50% 0%,#3a1826 0%,var(--bg) 55%);color:var(--soft);font-family:Georgia,'Times New Roman',serif;min-height:100vh;overflow-x:hidden}
-main{width:min(900px,92%);margin:auto}
-.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:70px 20px;position:relative}
-.eyebrow{letter-spacing:.35em;color:var(--pink);font:11px Arial,sans-serif}
-h1{font-size:clamp(48px,10vw,94px);font-weight:400;letter-spacing:.06em;margin:22px 0 8px}
-.hero{overflow:hidden}
-.flower-garden{height:clamp(190px,30vh,270px);width:min(560px,95vw);margin:12px auto 8px;position:relative;display:flex;justify-content:center;align-items:flex-end;gap:clamp(22px,7vw,65px);pointer-events:none}
-.css-flower{position:relative;width:90px;height:190px;transform-origin:bottom center;animation:sway 4s ease-in-out infinite}
-.css-flower:nth-child(2){animation-delay:-1.2s;transform:scale(.88)}
-.css-flower:nth-child(3){animation-delay:-2.1s;transform:scale(.76)}
-.stem{position:absolute;bottom:0;left:50%;width:5px;height:125px;border-radius:8px;background:linear-gradient(#8bca91,#285b3b);transform:translateX(-50%)}
-.stem:before,.stem:after{content:"";position:absolute;width:35px;height:17px;background:linear-gradient(120deg,#397c4d,#9acb91);border-radius:100% 0 100% 0;top:52px}
-.stem:before{right:2px;transform:rotate(24deg)}
-.stem:after{left:2px;top:83px;transform:rotate(205deg)}
-.bloom{position:absolute;left:50%;top:25px;width:76px;height:76px;transform:translateX(-50%);animation:glow 3s ease-in-out infinite}
-.petal{position:absolute;left:50%;top:50%;width:30px;height:48px;border-radius:70% 70% 48% 48%;transform-origin:50% 90%;background:radial-gradient(ellipse at 50% 75%,#ffe0e9 0%,#f19ab6 48%,#a83d64 100%);box-shadow:0 0 12px #f59ab855}
-.petal:nth-child(1){transform:translate(-50%,-90%) rotate(0deg)}
-.petal:nth-child(2){transform:translate(-50%,-90%) rotate(60deg)}
-.petal:nth-child(3){transform:translate(-50%,-90%) rotate(120deg)}
-.petal:nth-child(4){transform:translate(-50%,-90%) rotate(180deg)}
-.petal:nth-child(5){transform:translate(-50%,-90%) rotate(240deg)}
-.petal:nth-child(6){transform:translate(-50%,-90%) rotate(300deg)}
-.flower-center{position:absolute;left:50%;top:50%;width:19px;height:19px;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,#fff1b8,#d58a48 70%);box-shadow:0 0 15px #ffd68a}
-@keyframes sway{0%,100%{rotate:-3deg}50%{rotate:3deg}}
-@keyframes glow{0%,100%{filter:drop-shadow(0 0 5px #f6a5c0)}50%{filter:drop-shadow(0 0 17px #ff8eb8)}}
-.hero-love{font-size:clamp(16px,3vw,22px);letter-spacing:.42em;color:#f3b7c8;margin:7px 0 15px;text-shadow:0 0 18px #ef8cac66}
-@media(prefers-reduced-motion:reduce){.css-flower,.bloom{animation:none}}
-.names{font-size:clamp(19px,4vw,27px);color:var(--pink);letter-spacing:.16em}
-.sub{font:13px Arial,sans-serif;letter-spacing:.12em;color:var(--muted);margin:28px 0}
-button,.button{border:1px solid #a95b75;background:linear-gradient(135deg,#68243b,#3a1726);color:#fff0f3;padding:14px 25px;border-radius:3px;text-decoration:none;letter-spacing:.1em;font:12px Arial,sans-serif;cursor:pointer;display:inline-block}
-button:hover,.button:hover{background:#82334f}
-section{padding:80px 0;border-top:1px solid #55303d;text-align:center}
-h2{font-weight:400;font-size:clamp(28px,5vw,42px);color:var(--pink);margin:0 0 25px}
-.letter{max-width:650px;margin:auto;font-size:19px;line-height:1.9;color:#ead5dc}
-.small{font:12px Arial,sans-serif;color:var(--muted);letter-spacing:.08em}
-.stars{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:35px 0}
-.star{width:90px;height:90px;border:1px solid #704052;border-radius:50%;display:grid;place-items:center;font-size:30px;color:var(--pink);background:#24131c;cursor:pointer}
-.reveal{max-width:500px;min-height:50px;margin:20px auto;color:var(--pink);font-size:18px;line-height:1.6}
-.cta{margin-top:24px}
-footer{text-align:center;padding:45px 10px 60px;color:#987b85;font:11px Arial,sans-serif;letter-spacing:.12em}
-.petal{position:fixed;top:-20px;color:#c77b91;opacity:.5;pointer-events:none;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-@media(max-width:600px){section{padding:60px 0}.letter{font-size:17px}.star{width:76px;height:76px}}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--pink:#ff9bc8;--rose:#ff6fae;--cream:#fff3f8;--bg:#100b20}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+.page{min-height:100svh;display:none;position:relative;overflow:hidden;padding:28px 20px 42px;align-items:center;justify-content:center;text-align:center}
+.page.active{display:flex;animation:appear .75s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.bg{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 30%,#53264d 0%,#20132f 42%,#100b20 78%)}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 15% 20%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 75% 14%,#ffd5e8 50%,transparent 60%),radial-gradient(2px 2px at 83% 72%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 27% 82%,#ffd5e8 50%,transparent 60%),radial-gradient(1px 1px at 52% 55%,#fff 50%,transparent 60%);background-size:240px 240px;opacity:.65;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.22;transform:translateY(-8px)}}
+.content{position:relative;z-index:2;width:min(680px,100%)}
+.eyebrow{letter-spacing:.25em;text-transform:uppercase;font-size:.7rem;color:#ffc0dd}
+h1,h2{font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;margin:15px 0}
+h1{font-size:clamp(2.5rem,9vw,5rem)}h2{font-size:clamp(2rem,7vw,3.5rem)}
+p{line-height:1.8;color:#f6dce9}
+.glow{color:#ffc0dd;text-shadow:0 0 18px #ff75b6}
+.btn{border:0;border-radius:999px;padding:14px 25px;background:linear-gradient(110deg,#ff8fbe,#ffc2dc);color:#351329;font-weight:700;font-size:.95rem;cursor:pointer;box-shadow:0 8px 30px #ff75b644;transition:transform .2s,box-shadow .2s;margin:12px 6px}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px #ff75b677}
+.btn.secondary{background:transparent;border:1px solid #ffafd0;color:#ffd5e7;box-shadow:none}
+.small{font-size:.83rem;color:#d8b8cb}
+.heart{font-size:2.2rem;display:inline-block;animation:beat 1.4s infinite}
+@keyframes beat{50%{transform:scale(1.2)}}
+.flower-scene{height:270px;position:relative;margin:12px auto 8px;max-width:480px}
+.flower{position:absolute;bottom:12px;width:7px;height:155px;background:linear-gradient(#6fd39c,#267d62);left:50%;transform-origin:bottom;border-radius:9px;animation:sway 4s ease-in-out infinite alternate}
+.flower:before{content:"";position:absolute;bottom:65px;left:-35px;width:42px;height:19px;background:#3ca77a;border-radius:100% 0 100% 0;transform:rotate(-22deg)}
+.flower:after{content:"";position:absolute;bottom:105px;left:4px;width:34px;height:16px;background:#4bc18a;border-radius:0 100% 0 100%;transform:rotate(24deg)}
+.flower .head{position:absolute;top:-24px;left:50%;width:78px;height:78px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,#ffd66f 0 13%,transparent 14%),radial-gradient(ellipse at 50% 0%,#ff9ecb 0 27%,transparent 29%),radial-gradient(ellipse at 100% 50%,#ff7db5 0 27%,transparent 29%),radial-gradient(ellipse at 50% 100%,#ffa5cf 0 27%,transparent 29%),radial-gradient(ellipse at 0% 50%,#ff7db5 0 27%,transparent 29%);filter:drop-shadow(0 0 12px #ff8dbb)}
+.f1{left:28%;height:125px;animation-delay:-1s;transform:rotate(-8deg)}.f2{left:50%;height:170px;transform:rotate(3deg)}.f3{left:72%;height:135px;animation-delay:-2s;transform:rotate(9deg)}
+@keyframes sway{to{rotate:5deg}}
+.ground{position:absolute;bottom:5px;left:8%;right:8%;height:12px;border-radius:50%;background:#3b8e6d;filter:blur(5px)}
+.letter{background:#fff4f8;color:#49263b;border-radius:22px;padding:25px 23px;text-align:left;box-shadow:0 18px 60px #0005;max-width:600px;margin:22px auto}
+.letter p{color:#59364b;line-height:1.9;margin:0 0 14px}
+.letter .sign{color:#b34d80;font-family:'Playfair Display',serif;font-size:1.3rem;text-align:right;margin-top:18px}
+.card{background:#ffffff0d;border:1px solid #ffb4d32c;border-radius:22px;padding:22px;backdrop-filter:blur(10px);margin:18px auto;max-width:560px}
+.question{font-family:'Playfair Display',serif;font-size:1.35rem;color:#ffe0ed;margin:0 0 12px}
+input,textarea{width:100%;border:1px solid #ffb4d355;background:#160f28;color:#fff0f7;border-radius:13px;padding:13px;font:inherit;margin:7px 0 14px;outline:none}
+textarea{min-height:82px;resize:vertical}
+input:focus,textarea:focus{border-color:#ff9bc8}
+.dots{display:flex;gap:7px;justify-content:center;position:absolute;bottom:17px;left:0;right:0;z-index:3}
+.dots span{width:7px;height:7px;border-radius:50%;background:#ffffff45}.dots span.on{background:#ffadd0;box-shadow:0 0 9px #ffadd0}
+@media(max-width:420px){.flower-scene{height:235px}.flower{height:125px}.f2{height:150px}.letter{padding:20px 18px}}
 </style>
 </head>
 <body>
-<main>
-<header class="hero">
-  <div>
-    <div class="eyebrow">A LITTLE WORLD, MADE FOR YOU</div>
-    <h1>BEYOND<br>ORDINARY</h1>
-    <div class="names">PIYU <span style="color:#98717e">×</span> DAKSHU</div>
-    <div class="flower-garden" aria-label="Three softly glowing animated flowers">
-      <div class="css-flower"><div class="stem"></div><div class="bloom"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div></div>
-      <div class="css-flower"><div class="stem"></div><div class="bloom"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div></div>
-      <div class="css-flower"><div class="stem"></div><div class="bloom"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="flower-center"></i></div></div>
-    </div>
-    <div class="hero-love" id="heroLove">I LOVE YOU</div>
-    <p class="sub">Some people make life feel a little more beautiful.</p>
-    <a class="button" href="#letter">OPEN THE LETTER</a>
-  </div>
-</header>
-<section id="letter">
-  <div class="eyebrow">A NOTE FOR YOU</div>
-  <h2>Dear Piyu,</h2>
-  <div class="letter">
-    I don't know how to put everything I feel into a few words, but I want you to know how much you mean to me. Thank you for your care, your patience, your little efforts, and for being part of my days.<br><br>
-    I hope we keep making memories, learning together, supporting each other, and choosing each other through all the ordinary and extraordinary days.<br><br>
-    This little page is just for you. Every click has a tiny surprise, and the last part is something I want to hear from you. ❤️<br><br>
-    <span style="color:var(--pink)">— Yours, Dakshu</span>
-  </div>
-</section>
-<section>
-  <div class="eyebrow">A FEW LITTLE SECRETS</div>
-  <h2>Find the hidden stars</h2>
-  <p class="small">Tap each star. There is a little message waiting.</p>
-  <div class="stars">
-    <button class="star" onclick="show(0)">✦</button>
-    <button class="star" onclick="show(1)">✧</button>
-    <button class="star" onclick="show(2)">✦</button>
-  </div>
-  <div class="reveal" id="reveal">Your surprises are waiting here…</div>
-</section>
-<section>
-  <div class="eyebrow">ONE LAST THING</div>
-  <h2>Your turn, Piyu.</h2>
-  <p class="letter">I made a few questions for you. Answer them whenever you feel like it. Your answers will be shared with Dakshu, so he can read them later. ❤️</p>
-  <p class="small">No rush. Just answer honestly.</p>
-  <div class="cta">
-    <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdjCrtn9pjCyaYjblpY9_QUTs5gdzs2ixl43mgBUDNUO1pIMQ/viewform?usp=publish-editor" target="_blank" rel="noopener">ANSWER MY QUESTIONS ♡</a>
-  </div>
-</section>
-<footer>MADE WITH CARE · PIYU × DAKSHU</footer>
-</main>
+<section class="page active" id="p1"><div class="bg"></div><div class="stars"></div><div class="content">
+<div class="eyebrow">A little something, made with love</div><div class="heart">♡</div>
+<h1>For <span class="glow">Piyu</span></h1>
+<p>One year of us. A little surprise is waiting for you...</p>
+<button class="btn" onclick="go(2)">Open your surprise →</button>
+<div class="small">Made by Dakshu ♡</div></div><div class="dots"><span class="on"></span><span></span><span></span><span></span></div></section>
+
+<section class="page" id="p2"><div class="bg"></div><div class="stars"></div><div class="content">
+<div class="eyebrow">A little garden, just for you</div>
+<h2 class="glow" id="loveTitle"></h2>
+<div class="flower-scene"><div class="ground"></div><div class="flower f1"><div class="head"></div></div><div class="flower f2"><div class="head"></div></div><div class="flower f3"><div class="head"></div></div></div>
+<p>Some things are hard to put into words.<br>So here's a little reminder instead. ❤️</p>
+<button class="btn" onclick="go(3)">Read my letter →</button><button class="btn secondary" onclick="go(1)">Back</button>
+</div><div class="dots"><span></span><span class="on"></span><span></span><span></span></div></section>
+
+<section class="page" id="p3"><div class="bg"></div><div class="stars"></div><div class="content">
+<div class="eyebrow">From my heart to yours</div><h2>My letter <span class="glow">♡</span></h2>
+<div class="letter">
+<p>Piyuu meri jaan meri cutie meri wify,</p>
+<p>Hame nahi pata ki ham kab mile the but 1 saal ho gaya hai first time mile.</p>
+<p>Is 1 year mai bahot kuch ho gaya. Yeh longest hoga ki mene kisi se itni baat ki ho.</p>
+<p>Mai explain nahi kar sakta Mai tujhse kitna pyar karta hu. Kabhi kabhi mann karta hai tu mere pass hoti toh teko hug karta kiss karta.</p>
+<p>Teko mere pass rakhta. Obsessed hu terese ab nahi reh sakta.</p>
+<p>Yeh 1 saal mai hamne ache and bure din dono dekhe hai.</p>
+<p>Ladai hui but phir bhi ham sath hai and hamesa rahenge.</p>
+<p>Thank you for everything, hamesa meri care karne and sath dene ke liye.</p>
+<div class="sign">— Dakshu ❤️</div>
+</div>
+<button class="btn" onclick="go(4)">One last thing →</button><button class="btn secondary" onclick="go(2)">Back</button>
+</div><div class="dots"><span></span><span></span><span class="on"></span><span></span></div></section>
+
+<section class="page" id="p4"><div class="bg"></div><div class="stars"></div><div class="content">
+<div class="eyebrow">Now it's your turn</div><h2>Tell me, <span class="glow">Piyu</span> 🥹</h2>
+<p>I have a few questions for you. Answer them honestly!</p>
+<div class="card">
+<p class="question">1. Mai 24 hours tere sath hota real mai toh kya karti?</p>
+<textarea id="a1" placeholder="Your answer..."></textarea>
+<p class="question">2. Mere sath tere dreams kya hai?</p>
+<textarea id="a2" placeholder="Your answer..."></textarea>
+<p class="question">3. Bacche kitne chahiye? 😋</p>
+<textarea id="a3" placeholder="Your answer..."></textarea>
+<p class="question">4. Apna question / message for me ❤️</p>
+<textarea id="a4" placeholder="Anything you want to tell me..."></textarea>
+<button class="btn" onclick="sendAnswers()">Submit my answers ♡</button>
+<p class="small" id="note">Your answers will open the response form.</p>
+</div>
+<button class="btn secondary" onclick="go(3)">Back to my letter</button>
+<div class="heart">♡</div><p class="small">Happy one year, Piyu. — Dakshu</p>
+</div><div class="dots"><span></span><span></span><span></span><span class="on"></span></div></section>
 <script>
-const loveText="I LOVE YOU";
-const loveNode=document.getElementById("heroLove");
-loveNode.textContent="";
-let loveIndex=0;
-(function revealLove(){
-  if(loveIndex<loveText.length){
-    loveNode.textContent+=loveText[loveIndex++];
-    setTimeout(revealLove,180);
-  }
-})();
-const messages=[
- "You make even the simplest moments feel special. ♡",
- "My favourite place is wherever we can laugh together.",
- "Whatever the future looks like, I hope we keep cheering each other on. ✨"
-];
-function show(i){document.getElementById('reveal').textContent=messages[i]}
-for(let i=0;i<16;i++){let p=document.createElement('span');p.className='petal';p.textContent='✿';p.style.left=Math.random()*100+'vw';p.style.animationDuration=(9+Math.random()*12)+'s';p.style.animationDelay=(-Math.random()*18)+'s';p.style.fontSize=(10+Math.random()*13)+'px';document.body.appendChild(p)}
+function go(n){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ const next=document.getElementById('p'+n); next.classList.add('active'); window.scrollTo({top:0,behavior:'smooth'});
+ if(n===2) typeLove();
+}
+let typed=false;
+function typeLove(){if(typed)return;typed=true;const t='I LOVE YOU';let i=0;const el=document.getElementById('loveTitle');const timer=setInterval(()=>{el.textContent+=t[i++];if(i>=t.length)clearInterval(timer)},180)}
+function sendAnswers(){
+ const answers=[1,2,3,4].map(i=>document.getElementById('a'+i).value.trim());
+ const url='https://docs.google.com/forms/d/e/1FAIpQLSdjCrtn9pjCyaYjblpY9_QUTs5gdzs2ixl43mgBUDNUO1pIMQ/viewform?usp=publish-editor';
+ if(answers.some(Boolean)){try{localStorage.setItem('piyu_answers_draft',JSON.stringify(answers))}catch(e){}}
+ document.getElementById('note').textContent='Google Form is opening. Please submit your answers there so Dakshu can see them.';
+ window.open(url,'_blank');
+}
 </script>
-</body>
-</html>
+</body></html>
