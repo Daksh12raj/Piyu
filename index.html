@@ -79,27 +79,35 @@ input:focus,textarea:focus{border-color:#ff9bc8}
 <p>Thank you for everything, hamesa meri care karne and sath dene ke liye.</p>
 <div class="sign">— Dakshu ❤️</div>
 </div>
-<button class="btn" onclick="go(4)">One last thing →</button><button class="btn secondary" onclick="go(2)">Back</button>
+<button class="btn" onclick="go(4)">One more question →</button><button class="btn secondary" onclick="go(2)">Back</button>
 </div><div class="dots"><span></span><span></span><span class="on"></span><span></span></div></section>
 
 <section class="page" id="p4"><div class="bg"></div><div class="stars"></div><div class="content">
-<div class="eyebrow">Now it's your turn</div><h2>Tell me, <span class="glow">Piyu</span> 🥹</h2>
-<p>I have a few questions for you. Answer them honestly!</p>
-<div class="card">
-<p class="question">1. Mai 24 hours tere sath hota real mai toh kya karti?</p>
-<textarea id="a1" placeholder="Your answer..."></textarea>
-<p class="question">2. Mere sath tere dreams kya hai?</p>
-<textarea id="a2" placeholder="Your answer..."></textarea>
-<p class="question">3. Bacche kitne chahiye? 😋</p>
-<textarea id="a3" placeholder="Your answer..."></textarea>
-<p class="question">4. Apna question / message for me ❤️</p>
-<textarea id="a4" placeholder="Anything you want to tell me..."></textarea>
-<button class="btn" onclick="sendAnswers()">Submit my answers ♡</button>
-<p class="small" id="note">Your answers will open the response form.</p>
+<div class="eyebrow">Ek chhota sa sawaal 😋</div><h2>Piyu, ek baat puchu?</h2>
+<div class="card" id="wifeCard">
+<p class="question">Piyu, mai aur wify rakhu toh problem nahi hai na… like harem? 🤡</p>
+<p class="small">Soch samajh ke answer dena 😂</p>
+<div id="choiceArea" style="position:relative;min-height:105px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap">
+<button class="btn secondary" id="noBtn" onclick="dodgeNo()">Naa nahi</button>
+<button class="btn" onclick="revealWife()">Haa rakh lo</button>
 </div>
-<button class="btn secondary" onclick="go(3)">Back to my letter</button>
-<div class="heart">♡</div><p class="small">Happy one year, Piyu. — Dakshu</p>
-</div><div class="dots"><span></span><span></span><span></span><span class="on"></span></div></section>
+<p class="small" id="wifeReply" aria-live="polite"></p>
+</div>
+<button class="btn secondary" onclick="go(3)">Back</button>
+</div><div class="dots"><span></span><span></span><span></span><span class="on"></span><span></span></div></section>
+
+<section class="page" id="p5"><div class="bg"></div><div class="stars"></div><div class="content">
+<div class="eyebrow">And one last little thing</div><div class="heart">♡</div>
+<h2>Ab tumhari baari, <span class="glow">Piyu</span></h2>
+<p>Tumhare liye kuch questions hain. Apne answers yahan share karna — I would love to read them. ❤️</p>
+<div class="card">
+<p class="question">Ready for your questions?</p>
+<button class="btn" onclick="sendAnswers()">Open your questions →</button>
+<p class="small" id="note">Your answers will be submitted through the form.</p>
+</div>
+<button class="btn secondary" onclick="go(4)">Back</button>
+<p class="small">Happy one year, Piyu. — Dakshu</p>
+</div><div class="dots"><span></span><span></span><span></span><span></span><span class="on"></span></div></section>
 <script>
 function go(n){
  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
@@ -108,10 +116,29 @@ function go(n){
 }
 let typed=false;
 function typeLove(){if(typed)return;typed=true;const t='I LOVE YOU';let i=0;const el=document.getElementById('loveTitle');const timer=setInterval(()=>{el.textContent+=t[i++];if(i>=t.length)clearInterval(timer)},180)}
+let dodgeCount=0;
+function dodgeNo(){
+ const b=document.getElementById('noBtn');
+ const area=document.getElementById('choiceArea');
+ dodgeCount++;
+ if(dodgeCount<=4){
+   b.style.position='absolute';
+   b.style.left=(8+Math.random()*55)+'%';
+   b.style.top=(Math.random()*58)+'px';
+   b.textContent=['Naa nahi 😤','Idhar nahi!','Pakad ke dikhao 😂','Almost!'][dodgeCount-1];
+ } else {
+   b.textContent='Theek hai, pakad liya 😂';
+   b.style.position='static';
+   document.getElementById('wifeReply').textContent='Arre, mazak tha! Ab “Haa rakh lo” dabao 😋';
+ }
+}
+function revealWife(){
+ document.getElementById('wifeReply').innerHTML='MAZAK KAR RAHA THA, WIFY! ❤️<br>Sirf tum hi ho meri wify. Koi aur nahi. 🥹';
+ document.getElementById('choiceArea').style.display='none';
+ setTimeout(()=>go(5),2600);
+}
 function sendAnswers(){
- const answers=[1,2,3,4].map(i=>document.getElementById('a'+i).value.trim());
  const url='https://docs.google.com/forms/d/e/1FAIpQLSdjCrtn9pjCyaYjblpY9_QUTs5gdzs2ixl43mgBUDNUO1pIMQ/viewform?usp=publish-editor';
- if(answers.some(Boolean)){try{localStorage.setItem('piyu_answers_draft',JSON.stringify(answers))}catch(e){}}
  document.getElementById('note').textContent='Google Form is opening. Please submit your answers there so Dakshu can see them.';
  window.open(url,'_blank');
 }
